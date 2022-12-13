@@ -9,3 +9,4 @@ Here you can find usefull links to Census data:
 * Gap minder: https://www.gapminder.org/
 * OECD data: https://data.oecd.org/
 * Our World in Data: https://ourworldindata.org/
+* European Historical Population Samples Network: https://ehps-net.eu/databases
