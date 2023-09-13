@@ -12,3 +12,5 @@ Here you can find usefull links to Census data:
 * Our World in Data: https://ourworldindata.org/
 * European Historical Population Samples Network: https://ehps-net.eu/databases
 * Harvard Data verse. A data repository with many data sets on lots of subjects where many researches archive their data. https://dataverse.harvard.edu
+* WVS. World Values Survey. https://www.worldvaluessurvey.org/WVSContents.jsp 
+* Latinobarómetro. Public Opinion Survey in Latin America.  https://www.latinobarometro.org/latContents.jsp
