@@ -1,6 +1,7 @@
 Welcome to the demography wiki!
 Here you can find usefull links to Census data: 
 * IPUMS. Provides census and survey data form around the world integrated across time and space. https://www.ipums.org
+* International IPUMS. Harmonized international census data for social sciences and health research. https://international.ipums.org/international/
 * UN. Word Population Prospects 2022. https://population.un.org/wpp/
 * WORLD BANK OPEN DATA. https://data.worldbank.org/
 * Current Population Survey (US). https://www.census.gov/programssurveys/cps.html
@@ -10,3 +11,4 @@ Here you can find usefull links to Census data:
 * OECD data: https://data.oecd.org/
 * Our World in Data: https://ourworldindata.org/
 * European Historical Population Samples Network: https://ehps-net.eu/databases
+* Harvard Data verse. A data repository with many data sets on lots of subjects where many researches archive their data. https://dataverse.harvard.edu
